@@ -3,7 +3,7 @@ export default function Home() {
     <main className="min-h-screen bg-slate-950 flex items-center justify-center">
       <div className="text-center space-y-4">
         <h1 className="text-5xl font-bold text-white">
-          RoadUN
+          RoadUNI
         </h1>
 
         <p className="text-slate-400 text-lg">
