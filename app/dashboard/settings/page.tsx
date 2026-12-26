@@ -8,7 +8,7 @@ function page() {
       </h1>
 
       <p className="text-muted-foreground mt-2">
-        Customize your RoadUN experience.
+        Customize your RoadUNI experience.
       </p>
     </div>
   )

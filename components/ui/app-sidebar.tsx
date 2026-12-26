@@ -51,12 +51,12 @@ export function AppSidebar() {
                         <SidebarMenuButton
                             size="lg"
                             render={<Link href="/dashboard" />}
-                            tooltip="RoadUN"
+                            tooltip="RoadUNI"
                             className="group-data-[collapsible=icon]:!p-0 group-data-[collapsible=icon]:justify-center [&_svg]:!size-8"
                         >
                             <GraduationCap className="size-8 shrink-0" />
                             <span className="truncate text-lg font-bold group-data-[collapsible=icon]:hidden">
-                                RoadUN
+                                RoadUNI
                             </span>
                         </SidebarMenuButton>
                     </SidebarMenuItem>
